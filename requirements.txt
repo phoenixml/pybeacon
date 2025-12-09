@@ -1,2 +1,2 @@
-M2Crypto==0.35.2
-requests==2.22.0
+M2Crypto==0.41.0
+requests==2.32.4
